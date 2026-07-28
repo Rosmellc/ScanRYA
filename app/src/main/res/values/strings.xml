@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">ScanRYA</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_scan">Escanear</string>
+    <string name="nav_settings">Configuración</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Mis Documentos</string>
+    <string name="home_empty">No hay documentos escaneados</string>
+    <string name="home_empty_subtitle">Toca el botón + para escanear tu primer documento</string>
+    <string name="home_search">Buscar documentos…</string>
+    <string name="home_sort_by_date">Fecha</string>
+    <string name="home_sort_by_name">Nombre</string>
+    <string name="home_filter_all">Todos</string>
+    <string name="home_filter_favorites">Favoritos</string>
+    <string name="home_documents_count">%d documentos</string>
+    <string name="home_pages_count">%d páginas</string>
+
+    <!-- Scanner Screen -->
+    <string name="scanner_title">Escanear Documento</string>
+    <string name="scanner_capture">Capturar</string>
+    <string name="scanner_auto_capture">Captura Automática</string>
+    <string name="scanner_flash_on">Flash Encendido</string>
+    <string name="scanner_flash_off">Flash Apagado</string>
+    <string name="scanner_mode_document">Documento</string>
+    <string name="scanner_mode_id">ID Card</string>
+    <string name="scanner_mode_passport">Pasaporte</string>
+    <string name="scanner_mode_receipt">Recibo</string>
+    <string name="scanner_mode_whiteboard">Pizarra</string>
+    <string name="scanner_mode_book">Libro</string>
+    <string name="scanner_detecting">Detectando documento…</string>
+    <string name="scanner_hold_steady">Mantén firme el dispositivo</string>
+
+    <!-- Crop Screen -->
+    <string name="crop_title">Recortar Documento</string>
+    <string name="crop_adjust">Ajustar esquinas</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manual</string>
+    <string name="crop_reset">Restablecer</string>
+    <string name="crop_confirm">Confirmar</string>
+
+    <!-- Filter Screen -->
+    <string name="filter_title">Mejorar Imagen</string>
+    <string name="filter_original">Original</string>
+    <string name="filter_bw">Blanco y Negro</string>
+    <string name="filter_scan">Escaneo</string>
+    <string name="filter_color">Color Mejorado</string>
+    <string name="filter_receipt">Recibo</string>
+    <string name="filter_book">Libro</string>
+    <string name="filter_id_card">Tarjeta ID</string>
+    <string name="filter_brightness">Brillo</string>
+    <string name="filter_contrast">Contraste</string>
+    <string name="filter_saturation">Saturación</string>
+    <string name="filter_apply">Aplicar</string>
+
+    <!-- OCR Screen -->
+    <string name="ocr_title">Reconocimiento de Texto</string>
+    <string name="ocr_processing">Procesando OCR…</string>
+    <string name="ocr_copy_all">Copiar Todo</string>
+    <string name="ocr_select_text">Seleccionar Texto</string>
+    <string name="ocr_share">Compartir Texto</string>
+    <string name="ocr_no_text">No se detectó texto</string>
+    <string name="ocr_confidence">Confianza: %d%%</string>
+
+    <!-- Document Detail -->
+    <string name="document_title">Detalle del Documento</string>
+    <string name="document_rename">Renombrar</string>
+    <string name="document_delete">Eliminar</string>
+    <string name="document_share">Compartir</string>
+    <string name="document_export_pdf">Exportar PDF</string>
+    <string name="document_add_page">Agregar Página</string>
+    <string name="document_ocr">Extraer Texto</string>
+    <string name="document_favorite">Favorito</string>
+    <string name="document_unfavorite">No Favorito</string>
+    <string name="document_pages">Páginas</string>
+    <string name="document_created">Creado: %s</string>
+    <string name="document_modified">Modificado: %s</string>
+
+    <!-- PDF Viewer -->
+    <string name="pdf_title">Visor PDF</string>
+    <string name="pdf_page">%d / %d</string>
+    <string name="pdf_share">Compartir PDF</string>
+    <string name="pdf_save">Guardar PDF</string>
+    <string name="pdf_print">Imprimir</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_general">General</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_storage">Almacenamiento</string>
+    <string name="settings_quality">Calidad de Imagen</string>
+    <string name="settings_quality_high">Alta (300 DPI)</string>
+    <string name="settings_quality_medium">Media (200 DPI)</string>
+    <string name="settings_quality_low">Baja (150 DPI)</string>
+    <string name="settings_auto_enhance">Mejora Automática</string>
+    <string name="settings_save_original">Guardar Original</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión %s</string>
+    <string name="settings_privacy_policy">Política de Privacidad</string>
+    <string name="settings_terms">Términos de Uso</string>
+
+    <!-- Common -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="loading">Cargando…</string>
+    <string name="error_generic">Ocurrió un error</string>
+    <string name="permission_required">Se requieren permisos</string>
+    <string name="permission_camera_message">ScanRYA necesita acceso a la cámara para escanear documentos</string>
+    <string name="permission_storage_message">ScanRYA necesita acceso al almacenamiento para guardar documentos</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Eliminar Documento</string>
+    <string name="dialog_delete_message">¿Estás seguro de que deseas eliminar este documento? Esta acción no se puede deshacer.</string>
+    <string name="dialog_rename_title">Renombrar Documento</string>
+    <string name="dialog_rename_hint">Nombre del documento</string>
+</resources>
